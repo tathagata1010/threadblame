@@ -1,0 +1,13 @@
+{
+  "name": "threadblame",
+  "version": "0.1.0",
+  "description": "Reads a Java thread dump and tells you which thread to blame: deadlocks, lock holders, exhausted pools and busy loops.",
+  "bin": { "threadblame": "bin/threadblame.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=18.3" },
+  "scripts": { "test": "node --test test/threadblame.test.js" },
+  "keywords": ["java", "jvm", "thread-dump", "jstack", "deadlock", "performance", "cli"],
+  "repository": { "type": "git", "url": "git+https://github.com/tathagata1010/threadblame.git" },
+  "author": "Tathagata Nandi",
+  "license": "MIT"
+}
